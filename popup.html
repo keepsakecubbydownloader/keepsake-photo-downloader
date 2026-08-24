@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Keepsake: Photo Downloader for Daycare Apps</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1 id="headerTitle">Keepsake</h1>
+      <p id="headerSubtitle" class="subtitle">
+        Bulk download your child's photos &amp; videos, organized by date.
+      </p>
+    </header>
+
+    <div id="warning" class="banner hidden"></div>
+
+    <section class="panel">
+      <label class="field">
+        <span>From date (optional)</span>
+        <input type="date" id="dateFrom" />
+      </label>
+      <label class="field">
+        <span>To date (optional)</span>
+        <input type="date" id="dateTo" />
+      </label>
+      <label class="checkbox">
+        <input type="checkbox" id="skipDownloaded" checked />
+        Skip files already downloaded
+      </label>
+    </section>
+
+    <section class="actions">
+      <button id="startBtn" class="primary">Download all</button>
+      <button id="cancelBtn" class="secondary hidden">Cancel</button>
+    </section>
+
+    <section id="status" class="status hidden">
+      <p id="statusText">Ready</p>
+      <div class="progress-track">
+        <div id="progressBar" class="progress-bar"></div>
+      </div>
+      <dl id="stats" class="stats hidden">
+        <div><dt>Saved</dt><dd id="statSaved">0</dd></div>
+        <div><dt>Found</dt><dd id="statFound">0</dd></div>
+        <div><dt>Skipped (dates)</dt><dd id="statSkippedDate">0</dd></div>
+        <div><dt>Skipped (existing)</dt><dd id="statSkippedExisting">0</dd></div>
+        <div><dt>Failed</dt><dd id="statFailed">0</dd></div>
+      </dl>
+    </section>
+
+    <footer>
+      <p id="footerText">
+        Sign in to your nursery app first, then click Download all. The extension scans every child profile automatically.
+      </p>
+      <p class="tip"><a href="https://buymeacoffee.com/keepsakecubby" id="tipLink" target="_blank" rel="noopener">☕ Buy me a coffee</a> if this saved you time — totally optional.</p>
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

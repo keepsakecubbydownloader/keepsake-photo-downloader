@@ -1,0 +1,54 @@
+{
+  "manifest_version": 3,
+  "name": "Keepsake: Photo Downloader for Daycare Apps",
+  "version": "1.4.0",
+  "description": "Download photos and videos from your own Lillio, Kidizz, or Bitcare account to your computer, organized by child and date. Not affiliated with or endorsed by any nursery platform.",
+  "permissions": ["downloads", "storage", "scripting"],
+  "host_permissions": [
+    "*://app.lillio.com/*",
+    "*://app.himama.com/*",
+    "*://*.himama.com/*",
+    "*://*.kidizz.com/*",
+    "*://app.bitcare.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Keepsake: Photo Downloader for Daycare Apps",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://app.lillio.com/*",
+        "*://app.himama.com/*",
+        "*://*.himama.com/*"
+      ],
+      "js": ["lillio-core.js", "content.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["*://*.kidizz.com/*"],
+      "js": ["archiver-shared.js", "kidizz-core.js", "content.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["*://app.bitcare.com/*"],
+      "js": ["archiver-shared.js", "bitcare-core.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

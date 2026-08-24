@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Privacy Policy — Keepsake: Photo Downloader for Daycare Apps</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body { font: 15px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #1f2937; max-width: 640px; margin: 40px auto; padding: 0 20px; }
+  h1 { font-size: 22px; }
+  h2 { font-size: 16px; margin-top: 28px; }
+  footer { margin-top: 40px; font-size: 13px; color: #6b7280; }
+</style>
+</head>
+<body>
+  <h1>Privacy Policy — Keepsake: Photo Downloader for Daycare Apps</h1>
+  <p><strong>Last updated: August 24, 2026</strong></p>
+
+  <h2>Summary</h2>
+  <p>This extension does not collect, transmit, sell, or store any of your data anywhere except your own computer. There is no server, no analytics, and no tracking of any kind.</p>
+
+  <h2>What the extension does</h2>
+  <p>When you click "Download all" while signed in to your own Lillio, Kidizz, or Bitcare account, the extension reads photo and video listings from that app's own pages using your existing, already-signed-in browser session, and saves the files to your computer's Downloads folder. It only ever accesses your own account's data — the same data you can already see by browsing the app yourself.</p>
+
+  <h2>What data is collected</h2>
+  <p>None. The extension does not use analytics, does not phone home, and does not send any information to the developer or to any third party.</p>
+
+  <h2>What data is stored, and where</h2>
+  <p>The extension uses Chrome's local <code>storage</code> API to remember two things, entirely on your own device:</p>
+  <ul>
+    <li>Your chosen date-range filter and "skip already downloaded" setting, so you don't have to re-enter them each time.</li>
+    <li>A list of which photo/video IDs have already been downloaded per platform (<code>lillioDownloaded</code>, <code>kidizzDownloaded</code>, <code>bitcareDownloaded</code>), so re-running the extension doesn't re-download the same files. These are opaque IDs only — no names or URLs.</li>
+  </ul>
+  <p>This data never leaves your browser. It is not synced, uploaded, or shared. Uninstalling the extension removes it.</p>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li><strong>downloads</strong> — to save photos/videos to your Downloads folder.</li>
+    <li><strong>storage</strong> — to remember your settings and download history locally, as described above.</li>
+    <li><strong>scripting</strong> — to load the extension's code into the nursery app page if it wasn't already active when the page opened.</li>
+    <li><strong>Host access to app.lillio.com, *.himama.com, *.kidizz.com, and app.bitcare.com</strong> — required so the extension can read your account's own photo data on those pages. No other websites are accessed.</li>
+  </ul>
+
+  <h2>Third parties</h2>
+  <p>None. This extension is not affiliated with, endorsed by, or connected to Lillio, Kidizz, Bitcare, or any other nursery platform. It is an independent tool built by a parent for other parents.</p>
+
+  <h2>Limited Use</h2>
+  <p>The use of information accessed through this extension adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements. Data accessed from nursery app pages is used only to download the user's own photos and videos to their computer. It is not sold, used for advertising, transferred to third parties, or used for purposes unrelated to this single purpose.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="mailto:keepsakecubby.downloader@gmail.com">keepsakecubby.downloader@gmail.com</a></p>
+
+  <footer>This policy applies only to the "Keepsake: Photo Downloader for Daycare Apps" Chrome extension.</footer>
+</body>
+</html>
