@@ -39,7 +39,7 @@ If this saves you time, you're welcome to [buy me a coffee](https://buymeacoffee
 Productivity (or Household/Lifestyle if offered in your region)
 
 ## Privacy policy URL
-`https://keepsakecubby.github.io/keepsake-photo-downloader/privacy-policy.html`
+`https://keepsakecubbydownloader.github.io/keepsake-photo-downloader/privacy-policy.html`
 
 ## Single purpose statement (for the "Privacy practices" tab)
 This extension has a single purpose: to let a signed-in Lillio, Kidizz, or Bitcare user download their own child's photos and videos from their account to their local computer.

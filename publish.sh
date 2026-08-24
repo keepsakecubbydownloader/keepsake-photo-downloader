@@ -2,7 +2,7 @@
 # Publish Keepsake under the keepsakecubby GitHub account (not personal git).
 set -euo pipefail
 
-REPO="keepsakecubby/keepsake-photo-downloader"
+REPO="keepsakecubbydownloader/keepsake-photo-downloader"
 EMAIL="keepsakecubby.downloader@gmail.com"
 NAME="KeepsakeCubby"
 
@@ -15,8 +15,8 @@ if ! gh auth status --hostname github.com 2>/dev/null | grep -q "Logged in"; the
 fi
 
 LOGIN="$(gh api user --jq .login)"
-if [ "$LOGIN" != "keepsakecubby" ]; then
-  echo "GitHub CLI is logged in as '$LOGIN', not keepsakecubby."
+if [ "$LOGIN" != "keepsakecubbydownloader" ]; then
+  echo "GitHub CLI is logged in as '$LOGIN', not keepsakecubbydownloader."
   echo "Run: gh auth logout && gh auth login"
   echo "Then sign in with the keepsakecubby GitHub account."
   exit 1
@@ -46,4 +46,4 @@ git push -u origin main
 
 echo ""
 echo "Done. Enable GitHub Pages: repo Settings → Pages → Deploy from branch main / root"
-echo "Privacy policy URL: https://keepsakecubby.github.io/keepsake-photo-downloader/privacy-policy.html"
+echo "Privacy policy URL: https://keepsakecubbydownloader.github.io/keepsake-photo-downloader/privacy-policy.html"
